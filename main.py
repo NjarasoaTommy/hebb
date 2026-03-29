@@ -1,4 +1,4 @@
-from lib.formel import matched
+from lib.formel import train
 
 dt = [
     {
@@ -23,4 +23,4 @@ dt = [
     }
 ]
 
-print(matched(2, 0, dt))
+print(train(dt))
