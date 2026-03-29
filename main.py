@@ -1,3 +1,26 @@
-from lib.formel import test
+from lib.formel import matched
 
-test("OK master")
+dt = [
+    {
+        'x' : 1, 
+        'y' : 1, 
+        'c' : 1, 
+    },
+    {
+        'x' : 1, 
+        'y' : -1, 
+        'c' : 1, 
+    },
+    {
+        'x' : -1, 
+        'y' : 1, 
+        'c' : -1, 
+    },
+    {
+        'x' : -1, 
+        'y' : -1, 
+        'c' : -1, 
+    }
+]
+
+print(matched(2, 0, dt))
