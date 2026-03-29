@@ -9,6 +9,6 @@ def show_step(w1, w2, data):
     print("Func :", w1, "* e1 +", w2, "* e2")
     print("===================================================================")
     for i in range(len(data)):
-        raw = data[i]
-        res = w1 * raw["x"] + w2 * raw["y"]
-        print(w1, "*", raw["x"], "+", w2, "*", raw["y"], "=", res, "==> sign(", res, ") =", sign(res), "<------------------>", raw["c"], "(attendu)")
+        row = data[i]
+        res = w1 * row["x"] + w2 * row["y"]
+        print(w1, "*", row["x"], "+", w2, "*", row["y"], "=", res, "==> sign(", res, ") =", sign(res), "<------------------>", row["c"], "(attendu)")

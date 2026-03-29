@@ -6,14 +6,14 @@ def train(learn_basic_data):
     learn = True
     i = 0
     while learn:
-        raw = learn_basic_data[i]
-        if(check_one(w1, w2, raw["x"], raw["y"], raw["c"])):
+        row = learn_basic_data[i]
+        if(check_one(w1, w2, row["x"], row["y"], row["c"])):
             if matched(w1, w2, learn_basic_data):
                 learn = False
                 return w1, w2
         else:
-            w1 = w1 + u * raw["x"] * raw["c"]
-            w2 = w2 + u * raw["y"] * raw["c"]
+            w1 = w1 + u * row["x"] * row["c"]
+            w2 = w2 + u * row["y"] * row["c"]
             i = i + 1
             if i == len(learn_basic_data):
                 i = 0
