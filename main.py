@@ -1,4 +1,5 @@
 from lib.formel import train
+from lib.visual import show_truth_table
 
 dt = [
     {
@@ -24,3 +25,4 @@ dt = [
 ]
 
 print(train(dt))
+show_truth_table(dt)
