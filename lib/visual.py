@@ -11,4 +11,4 @@ def show_step(w1, w2, data):
     for i in range(len(data)):
         raw = data[i]
         res = w1 * raw["x"] + w2 * raw["y"]
-        print(w1, "*", raw["x"], "+", w2, "*", raw["y"], "=", res, "==> sign(", res, ") =", sign(res))
+        print(w1, "*", raw["x"], "+", w2, "*", raw["y"], "=", res, "==> sign(", res, ") =", sign(res), "<------------------>", raw["c"], "(attendu)")
