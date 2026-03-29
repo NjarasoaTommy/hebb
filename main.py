@@ -1,5 +1,5 @@
 from lib.formel import train
-from lib.visual import show_truth_table
+from lib.visual import show_truth_table, show_step
 
 dt = [
     {
@@ -24,5 +24,6 @@ dt = [
     }
 ]
 
-print(train(dt))
+w1, w2 = train(dt)
 show_truth_table(dt)
+show_step(w1, w2, dt)
